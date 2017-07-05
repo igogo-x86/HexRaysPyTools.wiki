@@ -1,3 +1,8 @@
+### July 2017
+
+* Deep scanning first argument of functions selected in "Functions window"
+* Changing type of field in Structure Builder (by double click)
+
 ### June 2017
 
 * *Create new field* feature by clicking on gap-field. Allows to insert user-made field. Place where to insert it is calculated automatically and new gap paddings will be also created
