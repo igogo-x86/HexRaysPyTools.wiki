@@ -1,3 +1,10 @@
+### March 2018 ([Insomni'hack](insomnihack.ch))
+
+* Whole code cross-references for existing structures
+* Guess Allocation feature
+* More recasts
+* API (with no documentation yet)
+
 ### July 2017
 
 * Deep scanning first argument of functions selected in "Functions window"
