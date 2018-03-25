@@ -3,6 +3,7 @@
 * Whole code cross-references for existing structures
 * Guess Allocation feature
 * More recasts
+* Propagate names
 * API (with no documentation yet)
 
 ### July 2017
